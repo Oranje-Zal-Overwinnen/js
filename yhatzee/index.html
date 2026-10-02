@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yahtzee Spel</title>
+  </head>
+  <body>
+    <h1>Yahtzee</h1>
+
+    <div>
+      <h3>Dobbelstenen</h3>
+      <div id="dobbelstenen-container">
+        <button id="dobbel-0">-</button>
+        <button id="dobbel-1">-</button>
+        <button id="dobbel-2">-</button>
+        <button id="dobbel-3">-</button>
+        <button id="dobbel-4">-</button>
+      </div>
+      <p>Worpen over: <span id="worpen-teller">3</span></p>
+      <button id="gooi-knop">Gooi Dobbelstenen</button>
+    </div>
+
+    <div>
+      <h3>Scorekaart</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Categorie</th>
+            <th>Score</th>
+            <th>Actie</th>
+          </tr>
+        </thead>
+        <tbody id="scorekaart-romp">
+          <tr data-cat="enen">
+            <td>Enen</td>
+            <td class="score">-</td>
+            <td><button class="schrijf-knop">Kies</button></td>
+          </tr>
+          <tr data-cat="tweeen">
+            <td>Tweeen</td>
+            <td class="score">-</td>
+            <td><button class="schrijf-knop">Kies</button></td>
+          </tr>
+          <tr data-cat="drieen">
+            <td>Drieen</td>
+            <td class="score">-</td>
+            <td><button class="schrijf-knop">Kies</button></td>
+          </tr>
+          <tr data-cat="vieren">
+            <td>Vieren</td>
+            <td class="score">-</td>
+            <td><button class="schrijf-knop">Kies</button></td>
+          </tr>
+          <tr data-cat="vijven">
+            <td>Vijven</td>
+            <td class="score">-</td>
+            <td><button class="schrijf-knop">Kies</button></td>
+          </tr>
+          <tr data-cat="zesjes">
+            <td>Zesjes</td>
+            <td class="score">-</td>
+            <td><button class="schrijf-knop">Kies</button></td>
+          </tr>
+
+          <tr>
+            <td>Subtotaal Boven</td>
+            <td id="subtotaal-boven">0</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Bonus Boven (+35)</td>
+            <td id="bonus-boven">0</td>
+            <td></td>
+          </tr>
+
+          <tr data-cat="drieGelijke">
+            <td>Drie Gelijke</td>
+            <td class="score">-</td>
+            <td><button class="schrijf-knop">Kies</button></td>
+          </tr>
+          <tr data-cat="vierGelijke">
+            <td>Vier Gelijke</td>
+            <td class="score">-</td>
+            <td><button class="schrijf-knop">Kies</button></td>
+          </tr>
+          <tr data-cat="fullHouse">
+            <td>Full House</td>
+            <td class="score">-</td>
+            <td><button class="schrijf-knop">Kies</button></td>
+          </tr>
+          <tr data-cat="kleineStraat">
+            <td>Kleine Straat</td>
+            <td class="score">-</td>
+            <td><button class="schrijf-knop">Kies</button></td>
+          </tr>
+          <tr data-cat="groteStraat">
+            <td>Grote Straat</td>
+            <td class="score">-</td>
+            <td><button class="schrijf-knop">Kies</button></td>
+          </tr>
+          <tr data-cat="yahtzee">
+            <td>Yahtzee</td>
+            <td class="score">-</td>
+            <td><button class="schrijf-knop">Kies</button></td>
+          </tr>
+          <tr data-cat="kans">
+            <td>Kans</td>
+            <td class="score">-</td>
+            <td><button class="schrijf-knop">Kies</button></td>
+          </tr>
+
+          <tr>
+            <td>Yahtzee Bonussen</td>
+            <td id="yahtzee-bonus-teller">0</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Totaal Onder</td>
+            <td id="totaal-onder">0</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td><strong>Eindscore</strong></td>
+            <td><strong id="eindscore">0</strong></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="game-over-bericht" style="display: none">
+      <h2>Spel Afgelopen!</h2>
+      <button id="nieuw-spel-knop">Nieuw Spel Starten</button>
+    </div>
+
+    <script src="yahtzee.js"></script>
+  </body>
+</html>

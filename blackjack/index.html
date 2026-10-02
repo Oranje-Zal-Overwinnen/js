@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Blackjack</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="game">
+      <h1>Blackjack</h1>
+
+      <p id="status_display" class="status">Klik op "Delen" om te beginnen.</p>
+
+      <section class="hand">
+        <div class="hand-header">
+          <h2>Dealer</h2>
+          <span id="dealer_score">Score: -</span>
+        </div>
+
+        <div id="dealer_cards" class="cards"></div>
+      </section>
+
+      <section class="hand">
+        <div class="hand-header">
+          <h2>Speler</h2>
+          <span id="player_score">Score: -</span>
+        </div>
+
+        <div id="player_cards" class="cards"></div>
+      </section>
+
+      <div class="controls">
+        <button id="deal">Delen</button>
+        <button id="pass" disabled>Pas</button>
+      </div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
+style.css

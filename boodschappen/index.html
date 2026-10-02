@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Boodschappenlijst</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <table id="groceries">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Prijs</th>
+          <th>Hoeveelheid</th>
+          <th>Subtotaal</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Rijst</td>
+          <td class="productPrice">1.00</td>
+          <td>
+            <input type="number" value="0" class="productQuantity" />
+          </td>
+          <td class="productTotalCost">0.00</td>
+        </tr>
+
+        <tr>
+          <td>Broccoli</td>
+          <td class="productPrice">0.99</td>
+          <td>
+            <input type="number" value="0" class="productQuantity" />
+          </td>
+          <td class="productTotalCost">0.00</td>
+        </tr>
+
+        <tr>
+          <td>Koekjes</td>
+          <td class="productPrice">1.20</td>
+          <td>
+            <input type="number" value="0" class="productQuantity" />
+          </td>
+          <td class="productTotalCost">0.00</td>
+        </tr>
+
+        <tr>
+          <td>Noten</td>
+          <td class="productPrice">2.99</td>
+          <td>
+            <input type="number" value="0" class="productQuantity" />
+          </td>
+          <td class="productTotalCost">0.00</td>
+        </tr>
+      </tbody>
+
+      <tfoot>
+        <tr>
+          <td colspan="3">Totaal</td>
+          <td id="totalCost">0.00</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <script src="script.js"></script>
+  </body>
+</html>
